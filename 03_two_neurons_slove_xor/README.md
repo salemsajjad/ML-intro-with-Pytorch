@@ -1,6 +1,6 @@
 # Episode 3 — Two neurons solve what one could not
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/salemsajjad/ML-intro-with-Pytorch/blob/main/03_two_layer_xor/03_Two_neurons_solve_XOR.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/salemsajjad/ML-intro-with-Pytorch/blob/main/03_two_neurons_slove_xor/03_Two_neurons_solve_XOR.ipynb)
 
 Part of the [ML intro with PyTorch](../README.md) series.
 
