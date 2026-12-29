@@ -4,9 +4,3 @@ data/
 # notebooks and Python leave these behind
 .ipynb_checkpoints/
 __pycache__/
-
-# video files and video production stay on the computer
-*.mp4
-/animated/
-/improved/
-/0*/*.png
