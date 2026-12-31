@@ -114,6 +114,10 @@ Chest X-rays, two kinds of mistakes, and a model that looks at the wrong thing.<
 
 Videos: coming soon.
 
+## Extra: the confusion matrix, as a PDF
+
+[A 13-page visual guide](confusion_matrix_guide/) to accuracy, recall, specificity, precision, F1, ROC and AUC, explained with a grain sorter.
+
 ## What we measured
 
 | # | episode | result |
