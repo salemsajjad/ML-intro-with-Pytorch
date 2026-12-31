@@ -18,12 +18,14 @@ notebook ends with things to try yourself.
 <b>1. What is a neuron, really?</b><br>
 One neuron makes a real decision, and draws one straight line.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/01_what_is_a_neuron/01_What_is_a_neuron.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/LWKs1xSIx_U">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="02_xor_limitation/02_Why_XOR_fails.ipynb"><img src="assets/02.jpg" alt="Episode 2: Why a single neuron can't learn XOR"></a><br>
 <b>2. Why a single neuron can't learn XOR</b><br>
 We try 9,261 neurons on a tiny puzzle. Not one can solve it, and a picture shows why.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/02_xor_limitation/02_Why_XOR_fails.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/vz_MO76VQQw">▶ Watch the video</a>
 </td>
 </tr>
 <tr>
@@ -32,12 +34,14 @@ We try 9,261 neurons on a tiny puzzle. Not one can solve it, and a picture shows
 <b>3. Two neurons solve what one could not</b><br>
 Two neurons and one more to combine them. The first layer moves the points.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/03_two_neurons_slove_xor/03_Two_neurons_solve_XOR.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/0EsiS52dCpc">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="04_the_neuron_that_says_almost/04_The_neuron_that_says_almost.ipynb"><img src="assets/04.jpg" alt="Episode 4: The neuron that can say almost"></a><br>
 <b>4. The neuron that can say almost</b><br>
 Replace the cliff with a ramp, and a network can feel warmer or colder.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/04_the_neuron_that_says_almost/04_The_neuron_that_says_almost.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/cZJJQ5d0IWg">▶ Watch the video</a>
 </td>
 </tr>
 <tr>
@@ -46,12 +50,14 @@ Replace the cliff with a ramp, and a network can feel warmer or colder.<br>
 <b>5. How a neuron learns</b><br>
 Guess, measure the error, step downhill, repeat.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/05_how_a_neuron_learns/05_How_a_neuron_learns.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/y2wZFCpqWEI">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="06_what_learning_rate_does/06_What_learning_rate_does.ipynb"><img src="assets/06.jpg" alt="Episode 6: What learning rate actually does"></a><br>
 <b>6. What learning rate actually does</b><br>
 One setting decides if a neuron learns in 5 steps or never.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/06_what_learning_rate_does/06_What_learning_rate_does.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/xD74KDe0fHU">▶ Watch the video</a>
 </td>
 </tr>
 <tr>
@@ -60,12 +66,14 @@ One setting decides if a neuron learns in 5 steps or never.<br>
 <b>7. XOR, but nobody picks the numbers</b><br>
 Backpropagation finds the numbers. Sometimes it gets stuck.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/07_xor_nobody_picks_the_numbers/07_XOR_nobody_picks_the_numbers.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/KnZ4waolTQ0">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="08_your_first_pytorch_model/08_Your_first_PyTorch_model.ipynb"><img src="assets/08.jpg" alt="Episode 8: Your first PyTorch model"></a><br>
 <b>8. Your first PyTorch model</b><br>
 The whole program by hand, then in PyTorch. The same math, less typing.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/08_your_first_pytorch_model/08_Your_first_PyTorch_model.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/jamKj-xpzwE">▶ Watch the video</a>
 </td>
 </tr>
 <tr>
@@ -74,12 +82,14 @@ The whole program by hand, then in PyTorch. The same math, less typing.<br>
 <b>9. Reading handwriting with 2,410 numbers</b><br>
 64 squares in, 10 answers out, and no rules from us.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/09_reading_handwriting/09_Reading_handwriting.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/Sq4-P5bippQ">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="10_what_the_network_sees/10_What_the_network_sees.ipynb"><img src="assets/10.jpg" alt="Episode 10: What does the network actually see?"></a><br>
 <b>10. What does the network actually see?</b><br>
 We open it up, move the digits, and scramble the squares.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/10_what_the_network_sees/10_What_the_network_sees.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/fJnGGrWJ4PI">▶ Watch the video</a>
 </td>
 </tr>
 <tr>
@@ -88,12 +98,14 @@ We open it up, move the digits, and scramble the squares.<br>
 <b>11. 9 numbers that find every edge</b><br>
 A convolution, by hand and in PyTorch.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/11_nine_numbers/11_Nine_numbers_that_find_edges.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/G4vzlxEdSPg">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="12_the_cnn/12_From_52_to_74_percent_the_CNN.ipynb"><img src="assets/12.jpg" alt="Episode 12: From 52% to 74%: the CNN"></a><br>
 <b>12. From 52% to 74%: the CNN</b><br>
 Real color photos (CIFAR-10): a dense network against a CNN.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/12_the_cnn/12_From_52_to_74_percent_the_CNN.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/kmSo2Dy-32E">▶ Watch the video</a>
 </td>
 </tr>
 <tr>
@@ -102,17 +114,19 @@ Real color photos (CIFAR-10): a dense network against a CNN.<br>
 <b>13. Less data, better results</b><br>
 Transfer learning with ResNet18.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/13_transfer_learning/13_Less_data_better_results.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/WixzZ1czAmM">▶ Watch the video</a>
 </td>
 <td width="50%" valign="top">
 <a href="14_first_medical_model/14_My_first_medical_AI_cheated.ipynb"><img src="assets/14.jpg" alt="Episode 14: My first medical AI cheated"></a><br>
 <b>14. My first medical AI cheated</b><br>
 Chest X-rays, two kinds of mistakes, and a model that looks at the wrong thing.<br>
 <a href="https://colab.research.google.com/github/salemsajjad/ml-intro-with-pytorch/blob/main/14_first_medical_model/14_My_first_medical_AI_cheated.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+&nbsp; <a href="https://youtu.be/c0TZrOKJo9o">▶ Watch the video</a>
 </td>
 </tr>
 </table>
 
-Videos: coming soon.
+**Videos:** [watch the whole playlist on YouTube](https://www.youtube.com/playlist?list=PLepfS-Gq8slQ).
 
 ## Extra: the confusion matrix, as a PDF
 
